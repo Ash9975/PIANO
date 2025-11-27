@@ -1,0 +1,82 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body {
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    gap: 20%;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.piano {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#heading{
+    font-size: 30px ;
+    color: white;
+}
+
+
+.white-key {
+    font-size: 20px;
+    color: black;
+    width: 60px;
+    height: 230px;
+    background: white;
+    border: 1px solid #5a5757;
+    position: relative;
+    z-index: 1;
+    border-radius: 0 0 8px 8px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.white-key.active {
+    background: #f5f5f5;
+    transform: translateY(4px);
+}
+
+.black-key {
+    border:#000;
+    color: WHITE;
+    width: 40px;
+    height: 140px;
+    background: black;
+    position: absolute;
+    top: 0%;
+   
+    z-index: 2;
+    border-radius: 0 0 6px 6px;
+    text-align: center;
+
+}
+
+.black-key.active {
+    background: #222;
+    transform: translateY(4px);
+}
+
+.csharp  { left:8%} 
+.dsharp  { left:19%}
+.fsharp  { left:30%}
+.gsharp  { left:63%}
+.asharp  { left:74%}
+.bsharp  { left:85%}
+
